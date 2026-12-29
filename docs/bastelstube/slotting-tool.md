@@ -16,7 +16,7 @@ Das [Slotting-Tool](https://github.com/gruppe-adler/slotting.gruppe-adler.de) er
 ### Beginn
 In einem Thread im Einsätze-Forum mit korrekter Syntax im Titel (YYYY-MM-DD, ...) erscheint ein Slotliste-Hinzufügen-Button im ersten Beitrag:
 
-![container-structure](~@assets/slotting/Slotbutton.jpg)
+![container-structure](/assets/slotting/Slotbutton.jpg)
 
 _Hinweis: Threaddatum muss in der Zukunft liegen (spätestens selber Tag 19.59 Uhr)_
 
@@ -25,7 +25,7 @@ Die Struktur kann mit Drag + Drop aus den Elementen rechts erstellt werden.
 
 ### Editieren und Löschen
 Editieren und Löschen geht über das Kontextmenü oben rechts an einer Slotliste.
-![container-structure](~@assets/slotting/Editbutton.jpg)
+![container-structure](/assets/slotting/Editbutton.jpg)
 
 ### UUIDs
 Schaltet man auf XML-Ansicht, sieht man in jedem Slot auch eine uuid. Diese ist einmalig für diesen Slot, an ihr hängt der Spieler. Mehrere identische UUIDs führen zu Fehlern. Deshalb beim Duplizieren immer rauslöschen (nicht nötig beim erstmaligen Erstellen, da sie erst nach Absenden generiert werden).

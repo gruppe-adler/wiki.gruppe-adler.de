@@ -1,4 +1,4 @@
-# :ambulance: Erste Hilfe Missionsbau
+# 🚑 Erste Hilfe Missionsbau
 
 Die ganze :poop: klappt nicht?
 Hier findest Du Lösungen auf die häufigsten Probleme, die beim Missionsbau auftreten – geordnet nach Typ.

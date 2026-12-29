@@ -79,7 +79,7 @@ _Selbstverteidigung im Nahbereich ist davon ausgenommen und jederzeit freigegebe
 Diese Frage ist relativ einfach zu beantworten: der point man (erster Mann) entscheidet wo es lang geht, der Kommandeur (Truppführer und aufwärts) gibt die grobe Richtung vor. Wenn der point man der Meinung ist eine leicht abweichende Route bietet mehr Deckung oder ist einfacher zu gehen kann er bis zu einem gewissen Grad von der vorgegebenen Richtung abweichen. Hierbei kommt es hauptsächlich auf die Zusammenarbeit mit dem Kommandeur an (sofern er nicht selber point man ist). Sprecht euch da einfach ab wie genau das gehalten werden soll.
 ### 3.2 Abstände
 Der Minimalabstand zwischen zwei Personen beträgt 5m (die Ringe im DUI Hud Classic Style sind 15m, 30m und 50m, wenn euer Symbol gelb leuchtet seid ihr zu nah dran!). Alles darunter ist zu eng und eine Granate schaltet direkt mehrere Leute aus. Diese Regel ist nur im Orts- und Häuserkampf außer Kraft gesetzt und dann auch nur, wenn es die Straße nicht anders zulässt. In den meisten Gassen lassen sich die 5m allerdings einhalten. Ansonsten gilt: so groß wie möglich, so klein wie nötig.
-![container-structure](~@assets/asop/Sthud.png)  
+![container-structure](/assets/asop/Sthud.png)  
 
 
 Die grundlegende Aufgabe einer Formation ist es Raum zu belegen. Je größer dieser Raum ist um so mehr Bewegungsfreiheit hat man und umso besser kann man auf Feindkontakt reagieren. Als Raum zählt hierbei allerdings nur der Bereich “innerhalb” einer Formation, z.B. die Fläche innerhalb des Keils.
@@ -92,7 +92,7 @@ Je nach Gelände und Situation gibt es dabei einen sweet spot, den man durch Üb
 
 Praktisch sollte man sich am ShackTac Hud orientieren. Minimalabstand ist der innerste Ring, Maximalabstand der äußere. Alles dazwischen ist Situationsabhängig ok.
 ### 3.3 Linie
-![container-structure](~@assets/asop/1600px-Taktisch_linie.jpg) 
+![container-structure](/assets/asop/1600px-Taktisch_linie.jpg) 
 
 **Geeignet für frontale Angriffe**  
 _ggf. von anderen Kräften die Flanken decken lassen_
@@ -102,7 +102,7 @@ _ggf. von anderen Kräften die Flanken decken lassen_
 🚫 Gegen Angriffe von der Seite ungeschützt  
 🚫 Schwer auf Seitenangriffe zu reagieren  
 :::
-<img align="right" height="240" src="~@assets/asop/line.png" style="margin-left: 1rem;" alt="line">
+<img align="right" height="240" src="/assets/asop/line.png" style="margin-left: 1rem;" alt="line">
 
 #### 3.3.1 Deckungsbereiche
 1. Front
@@ -111,7 +111,7 @@ _ggf. von anderen Kräften die Flanken decken lassen_
 4. Front  
 
 ### 3.4 Keil
-![container-structure](~@assets/asop/1600px-Taktisch_keil.jpg) 
+![container-structure](/assets/asop/1600px-Taktisch_keil.jpg) 
 
 
 
@@ -123,7 +123,7 @@ _ggf. von anderen Kräften die Flanken decken lassen_
 ✅ Gute Deckungsmöglichkeiten und Reaktionspotential in alle Richtungen  
 ✅ Die Flügel können ggf. einzeln kommandiert und bewegt werden, um Feuergefechte zu verschieben oder den Gegner zu flankieren 
 :::
-<img align="right" height="240" src="~@assets/asop/wedge.png" style="margin-left: 1rem;" alt="wedge">
+<img align="right" height="240" src="/assets/asop/wedge.png" style="margin-left: 1rem;" alt="wedge">
 
 #### 3.4.1 Deckungsbereiche
 1. leicht außen
@@ -132,7 +132,7 @@ _ggf. von anderen Kräften die Flanken decken lassen_
 4. leicht außen, ggf. hinten
 
 ### 3.5 Kolonne
-![container-structure](~@assets/asop/1600px-Taktisch_kolonne.jpg) 
+![container-structure](/assets/asop/1600px-Taktisch_kolonne.jpg) 
 
 
 
@@ -145,7 +145,7 @@ _ggf. von anderen Kräften die Flanken decken lassen_
 🚫 Extrem anfällig gegen Angriffe von vorne und hinten  
 🚫 Fehlende Flexibilität um schnell zu reagieren  
 :::
-<img align="right" height="240" src="~@assets/asop/column.png" style="margin-left: 1rem;" alt="column">
+<img align="right" height="240" src="/assets/asop/column.png" style="margin-left: 1rem;" alt="column">
 
 #### 3.5.1 Deckungsbereiche
 1. Front
@@ -155,7 +155,7 @@ _ggf. von anderen Kräften die Flanken decken lassen_
 
 ***
 ### 3.6 Wechseln zwischen den Formationen
-<img align="right"  height="240" src="~@assets/asop/formationen.gif" style="margin-left: 1rem;" alt="formationen">
+<img align="right"  height="240" src="/assets/asop/formationen.gif" style="margin-left: 1rem;" alt="formationen">
 
 Die Animation gibt einen guten Überblick über die Dynamik beim Wechsel von Formationen. Angefangen bei einer Reihe, die in einen Keil und von dort in eine Linie wechselt. Dabei sind diese Bewegungen dynamisch und fliessend. Sie sollten weniger als Ballet und mehr als natürliche Bewegungsformen angenommen werden. Perfektion der Bewegungen ist nicht so wichtig wie das Endergebnis im Sinne der Zielsetzung (Wirkungsrichtung, Deckungsbereiche).  
 ***  

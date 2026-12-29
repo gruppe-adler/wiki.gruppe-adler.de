@@ -1,4 +1,4 @@
-# :gear: CBA Settings
+# ⚙️ CBA Settings
 
 ## Wo finde ich die aktuellen Settings
 :bulb: [CO_Template](https://github.com/gruppe-adler/CO_Template.VR/releases)/[TvT_Template](https://github.com/gruppe-adler/TvT_Template.VR/releases) öffnen und unter **Settings** - **ADDON OPTIONS** schauen.

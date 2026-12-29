@@ -1,4 +1,4 @@
-# :gear: Arma Reforger Server Admin (arsa)
+# ⚙️ Arma Reforger Server Admin (arsa)
 
 [[toc]]
 

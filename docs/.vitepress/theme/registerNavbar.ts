@@ -1,5 +1,5 @@
 import { GradNavbar, GradPathChangedEvent } from '@gruppe-adler/navbar-component';
-import type { Router } from 'vue-router';
+import type { Router } from 'vitepress';
 
 export function registerNavbar(router: Router) {
     window.customElements.define('grad-navbar', GradNavbar);
@@ -15,7 +15,7 @@ export function registerNavbar(router: Router) {
         const path = (e as GradPathChangedEvent).gradPath;
 
         if (path === '/wiki') {
-            router.push('/');
+            router.go('/');
             e.preventDefault();
         }
     });

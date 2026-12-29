@@ -1,8 +1,10 @@
 {
-    "include": ["./docs/.vuepress/**/*.ts", "./docs/.vuepress/**/*.vue"],
+    "include": ["./docs/.vitepress/**/*.ts", "./docs/.vitepress/**/*.vue"],
+    "exclude": ["./docs/.vitepress/cache", "./docs/.vitepress/dist"],
     "compilerOptions": {
+        "target": "esnext",
         "module": "esnext",
-        "moduleResolution": "Node",
-        "types": ["vuepress/client-types"]
+        "moduleResolution": "bundler",
+        "types": ["vitepress/client", "node"]
     }
 }

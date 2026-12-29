@@ -5,7 +5,7 @@ Ab dem Zeitpunkt, an dem  dort seine Bewerbung eingeht, beginnt seine sechswöch
 Falls sich für den Anwärter entschieden wird, wird dieser am folgenden Hauptspieltag geadlert.  
 
 ## Stimmprozess
-![prozess](~@assets/adlerung/prozess.png)
+![prozess](/assets/adlerung/prozess.png)
 
 ### Begriffserklärungen
 * _Quorum_: Alle **Ja** und **Nein** Stimmen  

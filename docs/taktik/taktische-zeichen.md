@@ -55,7 +55,7 @@ In ACE kann man Marker mit gedrückter ALT-Taste und Drag&Drop verschieben.
 
 Zu berücksichtigen ist, dass im Spiel nur eine sehr begrenzte Auswahl an Taktischen Zeichen zur Verfügung steht. Eine wesentlich größere Auswahl bietet sich im Zeus Interface, sowie im Editor.
 
-![container-structure](~@assets/taktischezeichen/Takt_Zeichen_Auswahl.png)
+![container-structure](/assets/taktischezeichen/Takt_Zeichen_Auswahl.png)
 
 
  

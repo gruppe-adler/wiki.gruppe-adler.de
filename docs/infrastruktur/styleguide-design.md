@@ -1,4 +1,4 @@
-# :rainbow: Styleguide Design
+# 🌈 Styleguide Design
 
 > Diese Seite beinhaltet eine Zusammenfassung des [Design Style Guides](https://company-89075.frontify.com/d/TGzpvq9Hw4EM) der Gruppe Adler. Diese Vorgaben dienen der Einheitlichkeit unseres Contents und sollten, wenn möglich, weitestgehend eingehalten werden, damit der Wiedererkennungswert unseres Contents gewährleistet ist.
 
